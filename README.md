@@ -1,0 +1,1 @@
+haii aku lagi belajar komputasi awan (git)
